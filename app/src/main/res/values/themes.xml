@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HideMyApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF6C63FF</item>
+        <item name="colorPrimaryVariant">#FF5A52D5</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FF03DAC5</item>
+        <item name="android:statusBarColor">#FF0F0F23</item>
+        <item name="android:navigationBarColor">#FF1A1A2E</item>
+    </style>
+
+    <!-- NoDisplay theme for MainActivity — shows nothing, auto-hides immediately -->
+    <style name="Theme.HideMyApp.NoDisplay" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+</resources>
